@@ -1,8 +1,8 @@
-﻿<h1>Miguel de Carlo Gomes</h1>
+<h1>Miguel de Carlo Gomes</h1>
 
 **Desenvolvedor Back-end .NET** · Estagiário no BNE · ADS na UTP · Curitiba – PR
 
-Desenvolvo APIs em C# e .NET e gosto de entregar a funcionalidade inteira, do banco até a tela. Hoje faço estágio no BNE pela Escola de TI, onde trabalho no MoveOn, a plataforma interna de gestão de pessoas, e já concluí mais de 200 pull requests.
+Desenvolvo APIs em C# e .NET e gosto de entregar a funcionalidade inteira, do banco até a tela. Hoje faço estágio no BNE pela Escola de TI, onde trabalho no MoveOn, a plataforma interna de gestão de pessoas.
 
 [**🌐 Portfólio**](https://migueldecarlogomes.github.io/) · [LinkedIn](https://www.linkedin.com/in/migueldecarlogomes/) · [Currículo](https://migueldecarlogomes.github.io/miguel-de-carlo-gomes-cv.pdf) · [E-mail](mailto:migueldecarlogomes22@gmail.com)
 
@@ -41,20 +41,17 @@ Desenvolvo APIs em C# e .NET e gosto de entregar a funcionalidade inteira, do ba
 
 ## 🚀 Projetos
 
-### [Bardie](https://migueldecarlogomes.github.io/projetos/bardie/) · [abrir o app ↗](https://bardie-mu.vercel.app)
-Jogo competitivo de rolê: você faz check-in num bar de verdade, entra na partida da noite e pontua com o que faz lá. API própria em Node.js e Hono (22 módulos, quase 200 endpoints, mais de 50 testes), banco no Supabase com Postgres, PostGIS e regras de acesso por linha, app em React Native e integração contínua no GitHub Actions. Já testado com 6 pessoas; o código vai ser aberto em breve.
-
-### [MoveOn](https://migueldecarlogomes.github.io/projetos/moveon/) · estágio no BNE
-Plataforma interna de gestão de pessoas. Desenvolvi o organograma hierárquico (com prevenção de ciclos), a importação em lote de colaboradores via CSV, o dashboard de turnover e o fluxo de readmissão, da API em ASP.NET Core até a tela em Next.js. *Sistema interno: o código não é público.*
-
-### [publicar-azure](https://github.com/migueldecarlogomes/publicar-azure-skill)
-Skill open source para agentes de IA que publica código no Azure DevOps de ponta a ponta: revisão, branch, commit, task na sprint e pull request, aprendendo o padrão do time pelo histórico.
+<div align="center">
+<a href="https://migueldecarlogomes.github.io/projetos/bardie/"><img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/projetos/bardie.svg" width="49%" alt="Bardie: jogo de rolê em bares (Node.js, TypeScript, PostgreSQL, React Native)" /></a>
+<a href="https://migueldecarlogomes.github.io/projetos/moveon/"><img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/projetos/moveon.svg" width="49%" alt="MoveOn: gestão de pessoas no estágio do BNE (C#, ASP.NET Core, SQL Server, Next.js)" /></a>
+</div>
 
 ## 📈 Contribuições
 
-**211 pull requests** concluídos no estágio e **263 commits** desde junho de 2026 → [veja o calendário completo](https://migueldecarlogomes.github.io/contribuicoes/)
-
-<img width="100%" src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/profile-3d-contrib/profile-night-view.svg" alt="Calendário 3D de contribuições públicas no GitHub" />
+<div align="center">
+<a href="https://migueldecarlogomes.github.io/contribuicoes/"><img src="https://migueldecarlogomes.github.io/contribuicoes.svg" width="100%" alt="Calendário de commits desde junho de 2026, somando estágio e projetos pessoais" /></a>
+<br><sub>Clique para ver os detalhes por projeto e por mês.</sub>
+</div>
 
 ## 🎯 Agora
 
