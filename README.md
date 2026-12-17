@@ -48,13 +48,7 @@
 
 <br>
 
-<<<<<<< HEAD
-<a href="https://github.com/migueldecarlogomes/Bardie"><img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/projetos/bardie.svg?v=3" width="49%" alt="Bardie: jogo de rolê em bares (Node.js, TypeScript, PostgreSQL)" /></a>
-<a href="https://migueldecarlogomes.github.io/projetos/moveon/"><img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/projetos/moveon.svg?v=3" width="49%" alt="MoveOn: gestão de pessoas no estágio do BNE (C#, ASP.NET Core, SQL Server)" /></a>
-=======
-<a href="https://migueldecarlogomes.github.io/projetos/bardie/"><img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/projetos/bardie.svg?v=4" width="49%" alt="Bardie: jogo de rolê em bares (Node.js, TypeScript, PostgreSQL)" /></a>
-<a href="https://migueldecarlogomes.github.io/projetos/moveon/"><img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/projetos/moveon.svg?v=4" width="49%" alt="MoveOn: gestão de pessoas no estágio do BNE (C#, ASP.NET Core, SQL Server)" /></a>
->>>>>>> 97d32ef (FEAT: Logos nos cartoes de projeto)
+<a href="https://github.com/migueldecarlogomes/Bardie"><img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/projetos/bardie.svg?v=4" width="49%" alt="Bardie: jogo de rolê em bares (Node.js, TypeScript, PostgreSQL)" /></a>
 
 <br><br>
 
