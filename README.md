@@ -50,6 +50,8 @@
 
 <a href="https://migueldecarlogomes.github.io/projetos/bardie/"><img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/projetos/bardie.svg?v=4" width="49%" alt="Bardie: jogo de rolê em bares (Node.js, TypeScript, PostgreSQL)" /></a>
 <a href="https://migueldecarlogomes.github.io/projetos/moveon/"><img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/projetos/moveon.svg?v=4" width="49%" alt="MoveOn: gestão de pessoas no estágio do BNE (C#, ASP.NET Core, SQL Server)" /></a>
+<br>
+<a href="https://migueldecarlogomes.github.io/projetos/snackpay/"><img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/projetos/snackpay.svg?v=1" width="49%" alt="SnackPay: lanchonete de autoatendimento do BNE, feita em equipe (C#, ASP.NET Core, Next.js)" /></a>
 
 <br>
 
