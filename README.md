@@ -30,7 +30,7 @@
 <a href="https://migueldecarlogomes.github.io/stack/nextjs/" title="Next.js"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="52" height="52" alt="Next.js" /></a>&nbsp;
 <a href="https://migueldecarlogomes.github.io/stack/react/" title="React"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="52" height="52" alt="React" /></a>&nbsp;
 <a href="https://migueldecarlogomes.github.io/stack/typescript/" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="52" height="52" alt="TypeScript" /></a>&nbsp;
-<a href="https://migueldecarlogomes.github.io/stack/react-native/" title="React Native"><img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/stack/react-native.svg?v=3" width="52" height="52" alt="React Native" /></a>
+<a href="https://migueldecarlogomes.github.io/stack/react-native/" title="React Native"><img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/stack/react-native.svg?v=4" width="52" height="52" alt="React Native" /></a>
 <br><br><br>
 <a href="https://migueldecarlogomes.github.io/stack/#ferramentas"><img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/rotulos/ferramentas.svg?v=3" height="30" alt="Ferramentas" /></a><br><br>
 <a href="https://migueldecarlogomes.github.io/stack/azure-devops/" title="Azure DevOps"><img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/stack/azure-devops.svg?v=3" width="52" height="52" alt="Azure DevOps" /></a>&nbsp;
