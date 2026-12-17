@@ -9,9 +9,9 @@
 <a href="https://migueldecarlogomes.github.io/miguel-de-carlo-gomes-cv.pdf"><img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/botoes/curriculo.svg?v=3" height="46" alt="Currículo" /></a>&nbsp;
 <a href="mailto:migueldecarlogomes22@gmail.com"><img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/botoes/email.svg?v=3" height="46" alt="E-mail" /></a>
 
-<br><br>
+<br>
 
-<img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/titulos/stack.svg?v=3" width="100%" alt="Stack" />
+<img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/titulos/stack.svg?v=5" width="100%" alt="Stack" />
 
 <br>
 
@@ -38,29 +38,30 @@
 <a href="https://migueldecarlogomes.github.io/stack/github-actions/" title="GitHub Actions"><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="52" height="52" alt="GitHub Actions" /></a>&nbsp;
 <a href="https://migueldecarlogomes.github.io/stack/claude-code/" title="Claude Code"><img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/stack/claude-code.svg?v=3" width="52" height="52" alt="Claude Code" /></a>&nbsp;
 <a href="https://migueldecarlogomes.github.io/stack/rider/" title="JetBrains Rider"><img src="https://skillicons.dev/icons?i=rider&theme=dark" width="52" height="52" alt="JetBrains Rider" /></a>
-<br><br><br>
+<br><br>
 
 <sub>Clique num ícone para ver como eu uso cada tecnologia.</sub>
 
-<br><br>
+<br>
 
-<img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/titulos/projetos.svg?v=3" width="100%" alt="Projetos" />
+<img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/titulos/projetos.svg?v=5" width="100%" alt="Projetos" />
 
 <br>
 
-<a href="https://github.com/migueldecarlogomes/Bardie"><img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/projetos/bardie.svg?v=4" width="49%" alt="Bardie: jogo de rolê em bares (Node.js, TypeScript, PostgreSQL)" /></a>
+<a href="https://migueldecarlogomes.github.io/projetos/bardie/"><img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/projetos/bardie.svg?v=4" width="49%" alt="Bardie: jogo de rolê em bares (Node.js, TypeScript, PostgreSQL)" /></a>
+<a href="https://migueldecarlogomes.github.io/projetos/moveon/"><img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/projetos/moveon.svg?v=4" width="49%" alt="MoveOn: gestão de pessoas no estágio do BNE (C#, ASP.NET Core, SQL Server)" /></a>
 
-<br><br>
+<br>
 
-<img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/titulos/contribuicoes.svg?v=4" width="100%" alt="Contribuições" />
+<img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/titulos/contribuicoes.svg?v=5" width="100%" alt="Contribuições" />
 
 <br>
 
 <a href="https://migueldecarlogomes.github.io/contribuicoes/"><img src="https://migueldecarlogomes.github.io/contribuicoes.svg?v=5" width="100%" alt="Calendário de contribuições do último ano, somando estágio e projetos pessoais, atualizado todo dia" /></a>
 
-<br><br>
+<br>
 
-<img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/titulos/agora.svg?v=3" width="100%" alt="Agora" />
+<img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/titulos/agora.svg?v=5" width="100%" alt="Agora" />
 
 <br>
 
