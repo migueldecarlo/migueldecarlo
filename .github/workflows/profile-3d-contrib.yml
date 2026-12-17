@@ -17,7 +17,7 @@ jobs:
 
       - uses: yoshi389111/github-profile-3d-contrib@latest
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN }} # chave pessoal: a padrão do Actions não vê contribuições privadas
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: profile-3d-settings.json
 
