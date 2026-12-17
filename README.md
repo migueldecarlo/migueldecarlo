@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/banner.svg?v=3" width="100%" alt="Miguel de Carlo Gomes, desenvolvedor back-end .NET. Estagiário no BNE, ADS na UTP, Curitiba." />
 
-<br>
+<br><br>
 
 <a href="https://migueldecarlogomes.github.io/"><img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/botoes/portfolio.svg?v=3" height="46" alt="Ver meu portfólio" /></a>&nbsp;
 <a href="https://www.linkedin.com/in/migueldecarlogomes/"><img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/botoes/linkedin.svg?v=3" height="46" alt="LinkedIn" /></a>&nbsp;
@@ -53,11 +53,11 @@
 
 <br><br>
 
-<img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/titulos/contribuicoes.svg?v=3" width="100%" alt="Contribuições" />
+<img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/titulos/contribuicoes.svg?v=4" width="100%" alt="Contribuições" />
 
 <br>
 
-<a href="https://migueldecarlogomes.github.io/contribuicoes/"><img src="https://migueldecarlogomes.github.io/contribuicoes.svg?v=3" width="100%" alt="Calendário de commits desde junho de 2026, somando estágio e projetos pessoais" /></a>
+<a href="https://migueldecarlogomes.github.io/contribuicoes/"><img src="https://migueldecarlogomes.github.io/contribuicoes.svg?v=4" width="100%" alt="Calendário de commits desde junho de 2026, somando estágio e projetos pessoais" /></a>
 
 <br><br>
 
