@@ -1,108 +1,41 @@
-<div align="center">
+﻿<h1>Miguel de Carlo Gomes</h1>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,40:2E2E2E,70:8C8C8C,100:FFFFFF&height=230&section=header&text=Miguel%20de%20Carlo%20Gomes&fontSize=44&fontColor=FFFFFF&animation=twinkling&fontAlignY=35&desc=Backend%20Developer%20em%20forma%C3%A7%C3%A3o%20%7C%20ADS%20%40%20UTP&descAlignY=58&descSize=18" alt="Banner Miguel de Carlo Gomes" />
+**Desenvolvedor Back-end .NET** · Estagiário no BNE · ADS na UTP · Curitiba – PR
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=23&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=850&lines=Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Backend+Developer+em+forma%C3%A7%C3%A3o;Back-end+com+C%23+e+.NET;Estagi%C3%A1rio+de+Desenvolvimento+%40+BNE" alt="Typing animation" />
+Desenvolvo APIs em C# e .NET e gosto de entregar a funcionalidade inteira, do banco até a tela. Hoje faço estágio no BNE pela Escola de TI, onde trabalho no MoveOn, a plataforma interna de gestão de pessoas, e já concluí mais de 200 pull requests.
 
-<br>
+[**🌐 Portfólio**](https://migueldecarlogomes.github.io/) · [LinkedIn](https://www.linkedin.com/in/migueldecarlogomes/) · [Currículo](https://migueldecarlogomes.github.io/miguel-de-carlo-gomes-cv.pdf) · [E-mail](mailto:migueldecarlogomes22@gmail.com)
 
-<img height="48" src="https://skillicons.dev/icons?i=cs,dotnet,git&theme=dark&perline=3" alt="Stack" />&nbsp;&nbsp;<img height="48" width="48" src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/claude-icon.svg" alt="Claude" />&nbsp;&nbsp;<img height="48" width="48" src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/rider-icon.svg" alt="Rider" />&nbsp;&nbsp;<img height="48" width="48" src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/azure-devops-icon.svg" alt="Azure" />&nbsp;&nbsp;<img height="48" src="https://skillicons.dev/icons?i=github&theme=dark&perline=1" alt="GitHub" />
+## 🛠️ Stack
 
-<br><br>
+<sub>Clique numa tecnologia para ver o que ela é, como eu uso e em quais projetos.</sub>
 
-<a href="https://github.com/migueldecarlogomes">
-  <img src="https://img.shields.io/badge/GitHub-migueldecarlogomes-0A0A0A?style=for-the-badge&logo=github&logoColor=000000&labelColor=D4D4D4" alt="GitHub" />
-</a>
-<a href="https://www.linkedin.com/in/migueldecarlogomes/">
-  <img src="https://img.shields.io/badge/LinkedIn-Miguel%20de%20Carlo%20Gomes-0A0A0A?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHRleHQgeD0iMTIiIHk9IjE4IiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMwMDAwMDAiPmluPC90ZXh0Pjwvc3ZnPgo%3D&labelColor=D4D4D4" alt="LinkedIn" />
-</a>
-<a href="https://github.com/migueldecarlogomes/migueldecarlogomes/blob/main/assets/curriculo.pdf" target="_blank">
-  <img src="https://img.shields.io/badge/Curr%C3%ADculo-Miguel%20Gomes-0A0A0A?style=for-the-badge&logo=adobeacrobatreader&logoColor=000000&labelColor=D4D4D4" alt="Currículo" />
-</a>
+| | |
+|---|---|
+| **Back-end** | [![C#](https://img.shields.io/badge/C%23-a179dc?style=flat-square)](https://migueldecarlogomes.github.io/stack/csharp/) [![.NET](https://img.shields.io/badge/.NET-7b61ff?style=flat-square)](https://migueldecarlogomes.github.io/stack/dotnet/) [![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-5c2d91?style=flat-square)](https://migueldecarlogomes.github.io/stack/aspnet-core/) [![Entity Framework Core](https://img.shields.io/badge/Entity%20Framework%20Core-68217a?style=flat-square)](https://migueldecarlogomes.github.io/stack/entity-framework/) [![Node.js](https://img.shields.io/badge/Node.js-5fa04e?style=flat-square)](https://migueldecarlogomes.github.io/stack/nodejs/) |
+| **Banco de dados** | [![SQL Server](https://img.shields.io/badge/SQL%20Server-cc2927?style=flat-square)](https://migueldecarlogomes.github.io/stack/sql-server/) [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4f8cc9?style=flat-square)](https://migueldecarlogomes.github.io/stack/postgresql/) |
+| **Front-end** | [![Next.js](https://img.shields.io/badge/Next.js-111111?style=flat-square)](https://migueldecarlogomes.github.io/stack/nextjs/) [![React](https://img.shields.io/badge/React-1f6f8b?style=flat-square)](https://migueldecarlogomes.github.io/stack/react/) [![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square)](https://migueldecarlogomes.github.io/stack/typescript/) [![React Native](https://img.shields.io/badge/React%20Native-1f6f8b?style=flat-square)](https://migueldecarlogomes.github.io/stack/react-native/) |
+| **Ferramentas** | [![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078d4?style=flat-square)](https://migueldecarlogomes.github.io/stack/azure-devops/) [![Git](https://img.shields.io/badge/Git-f05032?style=flat-square)](https://migueldecarlogomes.github.io/stack/git/) [![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088ff?style=flat-square)](https://migueldecarlogomes.github.io/stack/github-actions/) [![Claude Code](https://img.shields.io/badge/Claude%20Code-de7356?style=flat-square)](https://migueldecarlogomes.github.io/stack/claude-code/) [![Rider](https://img.shields.io/badge/JetBrains%20Rider-dd1265?style=flat-square)](https://migueldecarlogomes.github.io/stack/rider/) |
 
-</div>
+## 🚀 Projetos
 
----
+### [Bardie](https://migueldecarlogomes.github.io/projetos/bardie/) · [abrir o app ↗](https://bardie-mu.vercel.app)
+Jogo competitivo de rolê: você faz check-in num bar de verdade, entra na partida da noite e pontua com o que faz lá. API própria em Node.js e Hono (22 módulos, quase 200 endpoints, mais de 50 testes), banco no Supabase com Postgres, PostGIS e regras de acesso por linha, app em React Native e integração contínua no GitHub Actions. Já testado com 6 pessoas; o código vai ser aberto em breve.
 
-## 🔥 Sobre mim
+### [MoveOn](https://migueldecarlogomes.github.io/projetos/moveon/) · estágio no BNE
+Plataforma interna de gestão de pessoas. Desenvolvi o organograma hierárquico (com prevenção de ciclos), a importação em lote de colaboradores via CSV, o dashboard de turnover e o fluxo de readmissão, da API em ASP.NET Core até a tela em Next.js. *Sistema interno: o código não é público.*
 
-Sou **Miguel de Carlo Gomes**, estudante de **Análise e Desenvolvimento de Sistemas** na **Universidade Tuiuti do Paraná (UTP)**, com ensino médio completo pelo **Colégio Adventista Boa Vista**. Atualmente sou **estagiário de desenvolvimento na BNE**, onde aplico na prática o que venho estudando.
+### [publicar-azure](https://github.com/migueldecarlogomes/publicar-azure-skill)
+Skill open source para agentes de IA que publica código no Azure DevOps de ponta a ponta: revisão, branch, commit, task na sprint e pull request, aprendendo o padrão do time pelo histórico.
 
-No dia a dia trabalho com **C# e .NET no back-end**, desenvolvendo APIs com ASP.NET Core e lidando com bancos como SQL Server e PostgreSQL. Na rotina da equipe, utilizo o Azure DevOps para acompanhar sprints em Scrum, abrir Pull Requests e rodar pipelines.
+## 📈 Contribuições
 
-```csharp
-var miguel = new
-{
-    Name = "Miguel de Carlo Gomes",
-    Role = "Backend Developer (em formação)",
-    Education = new
-    {
-        Course = "Análise e Desenvolvimento de Sistemas",
-        University = "Universidade Tuiuti do Paraná (UTP)",
-        HighSchool = "Colégio Adventista Boa Vista"
-    },
-    CurrentJob = "Estagiário de Desenvolvimento @ BNE",
-    Stack = new
-    {
-        Backend = new[] { "C#", ".NET", "Git" },
-        Tools = new[] { "Claude", "Rider", "Azure", "GitHub" }
-    },
-    Focus = "Evoluir como dev Backend, projeto a projeto",
-    FunFact = "Café forte e código limpo ☕🔥"
-};
-```
+**211 pull requests** concluídos no estágio e **263 commits** desde junho de 2026 → [veja o calendário completo](https://migueldecarlogomes.github.io/contribuicoes/)
 
-## ⚙️ Stack atual
+<img width="100%" src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/profile-3d-contrib/profile-night-view.svg" alt="Calendário 3D de contribuições públicas no GitHub" />
 
-<div align="center">
+## 🎯 Agora
 
-![C#](https://img.shields.io/badge/C%23-953CAD?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBkPSJNMTE3LjUgMzMuNWwuMy0uMmMtLjYtMS4xLTEuNS0yLjEtMi40LTIuNkw2Ny4xIDIuOWMtLjgtLjUtMS45LS43LTMuMS0uNy0xLjIgMC0yLjMuMy0zLjEuN2wtNDggMjcuOWMtMS43IDEtMi45IDMuNS0yLjkgNS40djU1LjdjMCAxLjEuMiAyLjMuOSAzLjRsLS4yLjFjLjUuOCAxLjIgMS41IDEuOSAxLjlsNDguMiAyNy45Yy44LjUgMS45LjcgMy4xLjcgMS4yIDAgMi4zLS4zIDMuMS0uN2w0OC0yNy45YzEuNy0xIDIuOS0zLjUgMi45LTUuNFYzNi4xYy4xLS44IDAtMS43LS40LTIuNnptLTUzLjUgNzBjLTIxLjggMC0zOS41LTE3LjctMzkuNS0zOS41UzQyLjIgMjQuNSA2NCAyNC41YzE0LjcgMCAyNy41IDguMSAzNC4zIDIwbC0xMyA3LjVDODEuMSA0NC41IDczLjEgMzkuNSA2NCAzOS41Yy0xMy41IDAtMjQuNSAxMS0yNC41IDI0LjVzMTEgMjQuNSAyNC41IDI0LjVjOS4xIDAgMTcuMS01IDIxLjMtMTIuNGwxMi45IDcuNmMtNi44IDExLjgtMTkuNiAxOS44LTM0LjIgMTkuOHpNMTE1IDYyaC0zLjJsLS45IDRoNC4xdjVoLTVsLTEuMiA2aC00LjlsMS4yLTZoLTMuOGwtMS4yIDZoLTQuOGwxLjItNkg5NHYtNWgzLjVsLjktNEg5NHYtNWg1LjNsMS4yLTZoNC45bC0xLjIgNmgzLjhsMS4yLTZoNC44bC0xLjIgNmgyLjJ2NXptLTEyLjcgNGgzLjhsLjktNGgtMy44eiIgZmlsbD0iI2ZmZmZmZiIvPjwvc3ZnPg%3D%3D)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
-
-## 🖥️ Digital Workstation
-
-<div align="center">
-
-![Claude](https://img.shields.io/badge/Claude-DE7356?style=for-the-badge&logo=claude&logoColor=white)
-![JetBrains Rider](https://img.shields.io/badge/Rider-FF318C?style=for-the-badge&logo=rider&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjZmZmZmZmIiBkPSJNMTIwLjg5IDI4LjQ0NXY2OS4yNjJsLTI4LjQ0NSAyMy4zMjQtNDQuMDktMTYuMDd2MTUuOTNMMjMuMzk1IDg4LjI1bDcyLjc0NiA1LjY4OFYzMS41NzRaTTk2LjY0IDMxLjkzIDU1LjgyIDcuMTF2MTYuMjg1TDE4LjM0OCAzNC40MTggNy4xMDkgNDguODUydjMyLjc4NWwxNi4wNzUgNy4xMVY0Ni43MThabTAgMCIvPjwvc3ZnPg%3D%3D)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-</div>
-
-## 📊 Contribuições em 3D
-
-<div align="center">
-
-<img width="100%" src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/profile-3d-contrib/profile-custom-white-wave.svg" alt="3D Contribution Calendar" />
-
-</div>
-
-## 🎯 Objetivo
-
-Consolidar minha base como **desenvolvedor Backend**, aprofundar C# e .NET, e seguir evoluindo através de projetos reais na faculdade, no estágio e nos meus próprios repositórios.
-
-## 📬 Contato
-
-<div align="center">
-
-| LinkedIn | E-mail | Currículo |
-| --- | --- | --- |
-| [migueldecarlogomes](https://www.linkedin.com/in/migueldecarlogomes/) | [migueldecarlogomes22@gmail.com](mailto:migueldecarlogomes22@gmail.com) | [miguel gomes](https://github.com/migueldecarlogomes/migueldecarlogomes/blob/main/assets/curriculo.pdf) |
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&width=760&lines=Aprendendo+todos+os+dias.;Construindo+meu+portf%C3%B3lio.;Backend+em+evolu%C3%A7%C3%A3o." alt="Footer typing animation" />
-
-<br><br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFFFFF,30:8C8C8C,70:2E2E2E,100:000000&height=140&section=footer&animation=twinkling" alt="Footer wave" />
-
-</div>
+- 💼 Estágio de back-end no BNE, no MoveOn
+- 📚 3º período de Análise e Desenvolvimento de Sistemas na UTP
+- 🎯 Me consolidar como desenvolvedor back-end .NET
