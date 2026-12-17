@@ -8,14 +8,36 @@ Desenvolvo APIs em C# e .NET e gosto de entregar a funcionalidade inteira, do ba
 
 ## 🛠️ Stack
 
-<sub>Clique numa tecnologia para ver o que ela é, como eu uso e em quais projetos.</sub>
+<p align="center"><sub>👆 Clique num ícone para abrir a página dele no meu portfólio: o que é, como eu uso e em quais projetos.</sub></p>
 
-| | |
-|---|---|
-| **Back-end** | [![C#](https://img.shields.io/badge/C%23-a179dc?style=flat-square)](https://migueldecarlogomes.github.io/stack/csharp/) [![.NET](https://img.shields.io/badge/.NET-7b61ff?style=flat-square)](https://migueldecarlogomes.github.io/stack/dotnet/) [![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-5c2d91?style=flat-square)](https://migueldecarlogomes.github.io/stack/aspnet-core/) [![Entity Framework Core](https://img.shields.io/badge/Entity%20Framework%20Core-68217a?style=flat-square)](https://migueldecarlogomes.github.io/stack/entity-framework/) [![Node.js](https://img.shields.io/badge/Node.js-5fa04e?style=flat-square)](https://migueldecarlogomes.github.io/stack/nodejs/) |
-| **Banco de dados** | [![SQL Server](https://img.shields.io/badge/SQL%20Server-cc2927?style=flat-square)](https://migueldecarlogomes.github.io/stack/sql-server/) [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4f8cc9?style=flat-square)](https://migueldecarlogomes.github.io/stack/postgresql/) |
-| **Front-end** | [![Next.js](https://img.shields.io/badge/Next.js-111111?style=flat-square)](https://migueldecarlogomes.github.io/stack/nextjs/) [![React](https://img.shields.io/badge/React-1f6f8b?style=flat-square)](https://migueldecarlogomes.github.io/stack/react/) [![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square)](https://migueldecarlogomes.github.io/stack/typescript/) [![React Native](https://img.shields.io/badge/React%20Native-1f6f8b?style=flat-square)](https://migueldecarlogomes.github.io/stack/react-native/) |
-| **Ferramentas** | [![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078d4?style=flat-square)](https://migueldecarlogomes.github.io/stack/azure-devops/) [![Git](https://img.shields.io/badge/Git-f05032?style=flat-square)](https://migueldecarlogomes.github.io/stack/git/) [![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088ff?style=flat-square)](https://migueldecarlogomes.github.io/stack/github-actions/) [![Claude Code](https://img.shields.io/badge/Claude%20Code-de7356?style=flat-square)](https://migueldecarlogomes.github.io/stack/claude-code/) [![Rider](https://img.shields.io/badge/JetBrains%20Rider-dd1265?style=flat-square)](https://migueldecarlogomes.github.io/stack/rider/) |
+<div align="center">
+
+<sub><b>BACK-END</b></sub><br>
+<a href="https://migueldecarlogomes.github.io/stack/csharp/" title="C#: clique para ver como eu uso"><img src="https://skillicons.dev/icons?i=cs&theme=dark" width="52" height="52" alt="C#" /></a>&nbsp;
+<a href="https://migueldecarlogomes.github.io/stack/dotnet/" title=".NET: clique para ver como eu uso"><img src="https://skillicons.dev/icons?i=dotnet&theme=dark" width="52" height="52" alt=".NET" /></a>&nbsp;
+<a href="https://migueldecarlogomes.github.io/stack/aspnet-core/" title="ASP.NET Core: clique para ver como eu uso"><img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/stack/aspnet-core.svg" width="52" height="52" alt="ASP.NET Core" /></a>&nbsp;
+<a href="https://migueldecarlogomes.github.io/stack/entity-framework/" title="Entity Framework Core: clique para ver como eu uso"><img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/stack/entity-framework.svg" width="52" height="52" alt="Entity Framework Core" /></a>&nbsp;
+<a href="https://migueldecarlogomes.github.io/stack/nodejs/" title="Node.js: clique para ver como eu uso"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="52" height="52" alt="Node.js" /></a>&nbsp;
+<br><br>
+<sub><b>BANCO DE DADOS</b></sub><br>
+<a href="https://migueldecarlogomes.github.io/stack/sql-server/" title="SQL Server: clique para ver como eu uso"><img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/stack/sql-server.svg" width="52" height="52" alt="SQL Server" /></a>&nbsp;
+<a href="https://migueldecarlogomes.github.io/stack/postgresql/" title="PostgreSQL: clique para ver como eu uso"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="52" height="52" alt="PostgreSQL" /></a>&nbsp;
+<br><br>
+<sub><b>FRONT-END</b></sub><br>
+<a href="https://migueldecarlogomes.github.io/stack/nextjs/" title="Next.js: clique para ver como eu uso"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="52" height="52" alt="Next.js" /></a>&nbsp;
+<a href="https://migueldecarlogomes.github.io/stack/react/" title="React: clique para ver como eu uso"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="52" height="52" alt="React" /></a>&nbsp;
+<a href="https://migueldecarlogomes.github.io/stack/typescript/" title="TypeScript: clique para ver como eu uso"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="52" height="52" alt="TypeScript" /></a>&nbsp;
+<a href="https://migueldecarlogomes.github.io/stack/react-native/" title="React Native: clique para ver como eu uso"><img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/stack/react-native.svg" width="52" height="52" alt="React Native" /></a>&nbsp;
+<br><br>
+<sub><b>FERRAMENTAS</b></sub><br>
+<a href="https://migueldecarlogomes.github.io/stack/azure-devops/" title="Azure DevOps: clique para ver como eu uso"><img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/stack/azure-devops.svg" width="52" height="52" alt="Azure DevOps" /></a>&nbsp;
+<a href="https://migueldecarlogomes.github.io/stack/git/" title="Git: clique para ver como eu uso"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="52" height="52" alt="Git" /></a>&nbsp;
+<a href="https://migueldecarlogomes.github.io/stack/github-actions/" title="GitHub Actions: clique para ver como eu uso"><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="52" height="52" alt="GitHub Actions" /></a>&nbsp;
+<a href="https://migueldecarlogomes.github.io/stack/claude-code/" title="Claude Code: clique para ver como eu uso"><img src="https://raw.githubusercontent.com/migueldecarlogomes/migueldecarlogomes/main/assets/stack/claude-code.svg" width="52" height="52" alt="Claude Code" /></a>&nbsp;
+<a href="https://migueldecarlogomes.github.io/stack/rider/" title="JetBrains Rider: clique para ver como eu uso"><img src="https://skillicons.dev/icons?i=rider&theme=dark" width="52" height="52" alt="JetBrains Rider" /></a>&nbsp;
+<br><br>
+
+</div>
 
 ## 🚀 Projetos
 
