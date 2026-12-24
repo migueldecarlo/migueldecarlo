@@ -5,7 +5,7 @@
 <br><br>
 
 <a href="https://migueldecarlo.github.io/"><img src="https://raw.githubusercontent.com/migueldecarlo/migueldecarlo/main/assets/botoes/portfolio.svg?v=20" height="46" alt="Ver meu portfólio" /></a>&nbsp;
-<a href="https://www.linkedin.com/in/migueldecarlogomes/"><img src="https://raw.githubusercontent.com/migueldecarlo/migueldecarlo/main/assets/botoes/linkedin.svg?v=20" height="46" alt="LinkedIn" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/migueldecarlo/"><img src="https://raw.githubusercontent.com/migueldecarlo/migueldecarlo/main/assets/botoes/linkedin.svg?v=20" height="46" alt="LinkedIn" /></a>&nbsp;
 <a href="https://migueldecarlo.github.io/miguel-de-carlo-gomes-cv.pdf"><img src="https://raw.githubusercontent.com/migueldecarlo/migueldecarlo/main/assets/botoes/curriculo.svg?v=20" height="46" alt="Currículo" /></a>&nbsp;
 <a href="mailto:migueldecarlogomes22@gmail.com"><img src="https://raw.githubusercontent.com/migueldecarlo/migueldecarlo/main/assets/botoes/email.svg?v=20" height="46" alt="E-mail" /></a>
 
