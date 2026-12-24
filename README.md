@@ -48,11 +48,11 @@
 
 <br>
 
-<a href="https://migueldecarlo.github.io/projetos/expense-tracker/"><img src="https://raw.githubusercontent.com/migueldecarlo/migueldecarlo/main/assets/projetos/expense-tracker.svg?v=21" width="49%" alt="Expense Tracker API: API pública de controle de gastos com testes xUnit, Dapper, Docker e CI (C#, ASP.NET Core, SQL Server)" /></a>
-<a href="https://migueldecarlo.github.io/projetos/bardie/"><img src="https://raw.githubusercontent.com/migueldecarlo/migueldecarlo/main/assets/projetos/bardie.svg?v=20" width="49%" alt="Bardie: jogo de rolê em bares (Node.js, TypeScript, PostgreSQL)" /></a>
+<a href="https://migueldecarlo.github.io/projetos/expense-tracker/"><img src="https://raw.githubusercontent.com/migueldecarlo/migueldecarlo/main/assets/projetos/expense-tracker.svg?v=22" width="49%" alt="Expense Tracker API: API pública de controle de gastos com testes xUnit, Dapper, Docker e CI (C#, ASP.NET Core, SQL Server)" /></a>
+<a href="https://migueldecarlo.github.io/projetos/bardie/"><img src="https://raw.githubusercontent.com/migueldecarlo/migueldecarlo/main/assets/projetos/bardie.svg?v=22" width="49%" alt="Bardie: jogo de rolê em bares (Node.js, TypeScript, PostgreSQL)" /></a>
 <br>
-<a href="https://migueldecarlo.github.io/projetos/moveon/"><img src="https://raw.githubusercontent.com/migueldecarlo/migueldecarlo/main/assets/projetos/moveon.svg?v=20" width="49%" alt="MoveOn: gestão de pessoas no estágio do BNE (C#, ASP.NET Core, SQL Server)" /></a>
-<a href="https://migueldecarlo.github.io/projetos/snackpay/"><img src="https://raw.githubusercontent.com/migueldecarlo/migueldecarlo/main/assets/projetos/snackpay.svg?v=20" width="49%" alt="SnackPay: lanchonete de autoatendimento do BNE, feita em equipe (C#, ASP.NET Core, Next.js)" /></a>
+<a href="https://migueldecarlo.github.io/projetos/moveon/"><img src="https://raw.githubusercontent.com/migueldecarlo/migueldecarlo/main/assets/projetos/moveon.svg?v=22" width="49%" alt="MoveOn: gestão de pessoas no estágio do BNE (C#, ASP.NET Core, SQL Server)" /></a>
+<a href="https://migueldecarlo.github.io/projetos/snackpay/"><img src="https://raw.githubusercontent.com/migueldecarlo/migueldecarlo/main/assets/projetos/snackpay.svg?v=22" width="49%" alt="SnackPay: lanchonete de autoatendimento do BNE, feita em equipe (C#, ASP.NET Core, Next.js)" /></a>
 
 <br>
 
